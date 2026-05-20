@@ -1,0 +1,6 @@
+# Frontend build outputs
+frontend/.expo/
+frontend/web-build/
+frontend/dist/
+frontend/android/
+frontend/ios/
